@@ -97,16 +97,6 @@
         "window": 1
       },
       {
-        "phases": {
-          "BED_MESH": 40,
-          "PURGING": 65
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795469975,
-        "total": 391,
-        "window": 1
-      },
-      {
         "heating": 53,
         "phases": {
           "BED_MESH": 13,
@@ -217,14 +207,27 @@
         "timestamp": 1795941397,
         "total": 1221,
         "window": 1
+      },
+      {
+        "heating": 51,
+        "phases": {
+          "BED_MESH": 13,
+          "HOMING": 9,
+          "PURGING": 411,
+          "QGL": 48
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796230936,
+        "total": 563,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Box_Base_ASA_9h55m.gcode\",\"job_id\":\"00022B\",\"object_height\":129.8,\"start_time\":1795940175.4537334}",
-        "outlines": "{\"filename\":\"Box_Base_ASA_9h55m.gcode\",\"objects\":[[[17.8,135.8],[55.0,56.0],[56.3,55.5],[276.6,158.2],[277.0,159.5],[239.9,239.3],[238.5,239.8],[18.3,137.1],[17.8,135.8]]]}"
+        "last_occupied": "{\"filename\":\"Quirkle_Stone_Print_V2_PLA+_1h32m.gcode\",\"job_id\":\"00022C\",\"object_height\":8.0,\"start_time\":1796230373.2827141}",
+        "outlines": "{\"filename\":\"Quirkle_Stone_Print_V2_PLA+_1h32m.gcode\",\"objects\":[[[114.9,109.9],[115.0,109.3],[115.4,108.7],[115.8,108.5],[116.4,108.4],[213.4,108.4],[214.2,108.6],[214.7,109.1],[214.9,109.9],[214.9,171.9],[214.7,172.6],[214.1,173.2],[213.4,173.4],[116.4,173.4],[115.6,173.1],[115.0,172.5],[114.9,171.9],[114.9,109.9]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -387,20 +390,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 24.869722222228678
+            "used_h": 26.50250000001193
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 24.869722222228678
+            "used_h": 26.50250000001193
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 24.869722222228678
+            "used_h": 26.50250000001193
           }
         },
-        "total_h": 24.869722222228678
+        "total_h": 26.50250000001193
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -536,7 +539,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2371230572462082
+        "heat_rate": 0.23326094448566437
       },
       "heater_bed": {
         "heat_rate": 4.072495460510254
